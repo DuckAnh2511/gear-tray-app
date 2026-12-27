@@ -1,0 +1,47 @@
+Gear Tray 2 is written in Rust. It is built with these open-source libraries:
+
+Rust crates (compiled into GearTray.exe / GearTrayUI.exe):
+- egui / eframe 0.33 — MIT OR Apache-2.0 — https://github.com/emilk/egui
+- windows / windows-sys (windows-rs) — MIT OR Apache-2.0 — https://github.com/microsoft/windows-rs
+- tiny_http 0.12 — MIT OR Apache-2.0 — https://github.com/tiny-http/tiny-http
+- schannel 0.1 — MIT — https://github.com/steffengy/schannel-rs
+- serde, serde_json — MIT OR Apache-2.0 — https://github.com/serde-rs
+- hidapi 2 (with the HIDAPI C library, BSD-style licence) — MIT — https://github.com/ruabmbua/hidapi-rs
+- ureq 3, rustls — MIT / Apache-2.0 / ISC — https://github.com/algesten/ureq, https://github.com/rustls/rustls
+- ring — Apache-2.0 AND ISC — https://github.com/briansmith/ring
+- webpki-roots (Mozilla's certificate list) — CDLA-Permissive-2.0 — https://github.com/rustls/webpki-roots
+- ccm, aes, hkdf, hmac, sha1, sha2, ctr (RustCrypto) — MIT OR Apache-2.0 — https://github.com/RustCrypto
+- qrcode 0.14 — MIT OR Apache-2.0 — https://github.com/kennytm/qrcode-rust
+  (plus their dependencies: MIT, Apache-2.0, ISC, BSD, BSL-1.0, zlib, Unicode-3.0)
+
+.NET libraries (unmodified binaries, in GearTray\sensors\lib):
+- LibreHardwareMonitorLib 0.9.6 — MPL-2.0 — https://github.com/LibreHardwareMonitor/LibreHardwareMonitor
+- HidSharp 2.6.4 — Apache-2.0 — https://software.seekye.com/hidsharp
+- DiskInfoToolkit 1.1.2 — MPL-2.0 — https://github.com/Blacktempel/DiskInfoToolkit
+- RAMSPDToolkit-NDD 1.4.2 — MPL-2.0 — https://github.com/Blacktempel/RAMSPDToolkit
+- BlackSharp.Core 1.0.7 — MPL-2.0 — https://github.com/Blacktempel/BlackSharp
+- System.Memory, System.Buffers, System.Numerics.Vectors, System.Runtime.CompilerServices.Unsafe,
+  System.Threading.AccessControl, System.Security.AccessControl, System.Security.Principal.Windows, System.CodeDom
+  — MIT — https://github.com/dotnet/runtime
+Source code of the MPL-2.0 libraries is available at the URLs above.
+
+Product pictures are not part of this package: the app fetches them from the makers' servers and shops.
+They belong to those companies.
+
+Font: Inter Display 4.1 is embedded in GearTrayUI.exe. Copyright (c) 2016 The Inter Project Authors
+(https://github.com/rsms/inter), SIL Open Font License 1.1, full text in Inter-OFL.txt.
+
+Not bundled, installed separately by the user if needed: PawnIO driver (https://pawnio.eu),
+Equalizer APO 1.4.2 (GPL-2.0, https://sourceforge.net/projects/equalizerapo/).
+
+Headphone corrections are fetched per model from AutoEq by Jaakko Pasanen (MIT, https://github.com/jaakkopasanen/AutoEq);
+measurements by the people named beside each model.
+
+Protocol references (no code copied): cngksy/wireless-battery (battery readers), Solaar (Logitech HID++ 2.0),
+OpenRazer (Razer), OpenRGB (Skydimo serial protocol, Aula wireless frames), keylux (Aula F75), libratbag, node-castv2 (Google Cast).
+Battery of other brands (facts only): HeyOkay/HaloBattery, champion3k/batteryhub-rust, Sapd/HeadsetControl,
+ivancacic/vxe-battery-tray, Techxey/atk-mouse-battery, HifumiDaisuki01/MchoseBatteryTray, alexfrih/mchose-linux,
+Rockeyxx/aj179-linux, echtzeit-solutions/monsgeek-akko-linux, IgnacioBarb/zowie-battery-tray, flozz/rivalcfg,
+ckb-next, Linux kernel (hid-corsair-void, hid-playstation).
+Headset controls: Sapd/HeadsetControl, HyperHeadset. Galaxy Buds: GalaxyBudsClient. CUKTECH charger: histion/CUTKECH-10-ultra.
+Sony headphones: mos9527/SonyHeadphonesClient, AndreasOlofsson/mdr-protocol, maniacx/BudsLink.
