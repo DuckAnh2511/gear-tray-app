@@ -2,9 +2,9 @@
 
 App nhỏ ở khay Windows: báo pin chuột, bàn phím, tai nghe không dây; chỉnh DPI, đèn, EQ; xem nhiệt độ và tình trạng máy. Miễn phí, tiếng Việt.
 
-### [⬇ Tải Gear Tray cho Windows](https://github.com/DuckAnh2511/gear-tray-app/releases/latest/download/GearTray.zip)
+### [⬇ Tải Gear Tray cho Windows](https://github.com/DuckAnh2511/gear-tray-app/releases/latest/download/GearTray-Setup.exe)
 
-Windows 10/11 64-bit, khoảng 10 MB.
+Windows 10/11 64-bit, một file khoảng 10 MB, không cần quyền admin.
 
 ![Theme Bàn máy](anh/ban-may.png)
 
@@ -14,9 +14,10 @@ Windows 10/11 64-bit, khoảng 10 MB.
 
 ## Cài
 
-1. Tải `GearTray.zip` ở trên, bấm chuột phải → **Extract All** để giải nén.
-2. Mở thư mục vừa giải nén, chạy **Install.cmd**, bấm **Yes** khi Windows hỏi quyền admin.
-3. Trình cài hỏi có cài thêm driver PawnIO không. Driver này để đọc nhiệt độ CPU và tốc độ quạt, bỏ qua vẫn dùng được phần còn lại.
+1. Tải và mở `GearTray-Setup.exe`.
+2. Bấm **Cài đặt**. Xong.
+
+Bộ cài chỉ chép app vào tài khoản Windows của bạn, không cài driver hay phần mềm nào khác. Muốn xem thêm nhiệt độ CPU và tốc độ quạt thì bật sau ở **Cài đặt → Chung → Quyền admin**: Windows hỏi xác nhận, và app hỏi có cài driver PawnIO không.
 
 App tự kiểm tra và cài bản mới. Tắt được ở **Cài đặt → Chung**.
 
@@ -48,8 +49,8 @@ Thiết bị của bạn không hiện hoặc hiện sai? Vào **Cài đặt →
 
 ## Gỡ
 
-Trong app: **Cài đặt → Tắt hẳn Gear Tray**. Sau đó xoá tác vụ `GearTray` trong Task Scheduler, thư mục `%LOCALAPPDATA%\GearTray` và lối tắt trong Start Menu.
+**Cài đặt Windows → Ứng dụng → Gear Tray → Gỡ cài đặt**. App, cài đặt, lịch sử, lối tắt và phần tự chạy được xoá hết.
 
-Hướng dẫn đầy đủ nằm trong `HUONG-DAN.txt`, phần mềm nguồn mở đã dùng nằm trong `THIRD-PARTY.txt`, đều có trong gói tải.
+Hướng dẫn đầy đủ nằm trong `HUONG-DAN.txt`, có trong `GearTray.zip` ở trang Releases. Phần mềm nguồn mở đã dùng nằm trong [THIRD-PARTY.txt](THIRD-PARTY.txt).
 
 Gear Tray là app cá nhân, không liên quan tới Logitech, Razer, Sony, Apple hay các hãng được nhắc tên.
