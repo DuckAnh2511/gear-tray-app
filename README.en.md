@@ -18,7 +18,7 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><img src="anh/ipad-en.png" alt="iPad and phone"><br><b>iPad and phone</b><br>See your PC over the same Wi-Fi, even on an iPad Air from 2013. The iPad can also be an extra Windows screen.</td>
-<td width="50%" valign="top"><img src="anh/ban-may-en.png" alt="Two themes"><br><b>Two themes</b><br>Dark cards you can drag around, or Console with an LED dot display and knobs. Colors can be changed.</td>
+<td width="50%" valign="top"><img src="anh/ban-may-en.png" alt="Two themes"><br><b>Two themes</b><br>Console with an LED dot display and knobs (the default), or dark cards you can drag around. Colors can be changed.</td>
 </tr>
 </table>
 
@@ -56,6 +56,7 @@ The app updates itself (turn that off in **Settings → General**). To see CPU t
 | HyperX | Cloud II, II Core, III, III S, Alpha (wireless) | Battery, sidetone, auto-off (by model) |
 | JBL | Quantum with a USB receiver | Battery, noise canceling, lights (by model; the controls are being fixed) |
 | Corsair | Wireless mice, keyboards, headsets | Battery |
+| Soundcore | R50i NC (P30i) | Noise canceling in 5 levels, ambient sound, EQ, touch controls, game mode, auto-off |
 | Samsung | Galaxy Buds | Battery, noise canceling, EQ |
 | Gamepads | Xbox, PS4, PS5 | Battery |
 | Other | Aula F75 lights, Skydimo lights, CUKTECH 10 Ultra charger | Change colors; view and switch each charger port |

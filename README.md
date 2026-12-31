@@ -18,7 +18,7 @@
 </tr>
 <tr>
 <td width="50%" valign="top"><img src="anh/ipad.png" alt="iPad và điện thoại"><br><b>iPad và điện thoại</b><br>Xem số liệu máy trong cùng Wi-Fi, chạy được cả iPad Air 2013. iPad còn dùng làm màn hình nối dài của Windows.</td>
-<td width="50%" valign="top"><img src="anh/ban-may.png" alt="Hai theme"><br><b>Hai theme</b><br>Thẻ tối kéo thả được bố cục, hoặc Bàn máy với màn hình chấm LED và núm xoay. Đổi được màu.</td>
+<td width="50%" valign="top"><img src="anh/ban-may.png" alt="Hai theme"><br><b>Hai theme</b><br>Bàn máy với màn hình chấm LED và núm xoay (mặc định), hoặc Thẻ tối kéo thả được bố cục. Đổi được màu.</td>
 </tr>
 </table>
 
@@ -56,6 +56,7 @@ App tự cập nhật (tắt được ở **Cài đặt → Chung**). Muốn xem
 | HyperX | Cloud II, II Core, III, III S, Alpha (bản không dây) | Pin, sidetone, hẹn giờ tắt (tuỳ mẫu) |
 | JBL | Quantum có đầu thu USB | Pin, chống ồn, đèn (tuỳ mẫu; phần chỉnh đang được sửa) |
 | Corsair | Chuột, bàn phím, tai nghe không dây | Pin |
+| Soundcore | R50i NC (P30i) | Chống ồn 5 mức, nghe xung quanh, EQ, thao tác chạm, chế độ game, tự tắt |
 | Samsung | Galaxy Buds | Pin, chống ồn, EQ |
 | Tay cầm | Xbox, PS4, PS5 | Pin |
 | Khác | Đèn bàn phím Aula F75, đèn Skydimo, sạc CUKTECH 10 Ultra | Đổi màu; xem và bật tắt từng cổng sạc |
